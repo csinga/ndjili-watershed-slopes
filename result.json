@@ -1,0 +1,44 @@
+{
+  "slope_pct": [
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      10.0,
+      25.0,
+      40.0,
+      null
+    ],
+    [
+      null,
+      10.0,
+      25.0,
+      40.0,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "zones": {
+    "A": {
+      "valid_ha": 0.04,
+      "steep_ha": 0.02,
+      "mean_pct": 17.5
+    },
+    "B": {
+      "valid_ha": 0.02,
+      "steep_ha": 0.02,
+      "mean_pct": 40.0
+    }
+  }
+}
